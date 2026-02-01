@@ -22,6 +22,6 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 - **Background:** Undergraduate and Frontend developer
 - **Learning Goals:** To get Skilled in Backend development
 - **Fun Fact:** I can be a comic person
-- **Date Added:** Februaru 1, 2026
+- **Date Added:** February 1, 2026
 
 
